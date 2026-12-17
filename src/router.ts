@@ -14,13 +14,6 @@ export const router = createBrowserRouter([
                 path: "/",
                 Component: HomeView
             },
-			{
-				path: 'bookings/create',
-					lazy: async () => {
-					const module = await import('./modules/booking/BookingCreateView')
-					return { Component: module.BookingCreateView}
-				},
-			},
 			
         ]
     },
